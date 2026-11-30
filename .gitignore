@@ -1,0 +1,21 @@
+# Datasets
+00/
+frames_jpg/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+debug_log.txt
+
+# macOS
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
